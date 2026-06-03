@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.me_oauth_tokens.json
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+logs/*
+!logs/.gitkeep
+*.log
+.DS_Store

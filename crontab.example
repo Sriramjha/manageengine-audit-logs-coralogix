@@ -1,0 +1,8 @@
+# ManageEngine audit logs -> Coralogix (every 5 minutes)
+# Install: crontab -e  then paste the line below (update INSTALL_PATH).
+#
+# SHELL=/bin/bash
+# */5 * * * * INSTALL_PATH/scripts/run_poll.sh >> INSTALL_PATH/logs/audit_sync.log 2>&1
+
+SHELL=/bin/bash
+*/5 * * * * /opt/manageengine-audit-coralogix/scripts/run_poll.sh >> /opt/manageengine-audit-coralogix/logs/audit_sync.log 2>&1
