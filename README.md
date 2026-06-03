@@ -39,7 +39,7 @@ Each run fetches events from the **last 5 minutes** (`interval=5`, `unit=M`) via
 ### Step 1 — Clone and install
 
 ```bash
-git clone https://github.com/YOUR_ORG/manageengine-audit-logs-coralogix.git
+git clone https://github.com/Sriramjha/manageengine-audit-logs-coralogix.git
 cd manageengine-audit-logs-coralogix
 
 python3 -m venv .venv
